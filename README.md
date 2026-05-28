@@ -1,10 +1,56 @@
-- 👋 Hi, I’m @sandswind
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+<div align="center">
 
-<!---
-sandswind/sandswind is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+```
+ ░██████╗░█████╗░███╗░░██╗██████╗░░██████╗░██╗░░░░░██╗███╗░░██╗██████╗░
+ ██╔════╝██╔══██╗████╗░██║██╔══██╗██╔════╝░██║░░░░░██║████╗░██║██╔══██╗
+ ╚█████╗░███████║██╔██╗██║██║░░██║╚█████╗░░██║░░║░░██║██╔██╗██║██║░░██║
+ ░╚═══██╗██╔══██║██║╚████║██║░░██║░╚═══██╗░██║░████╗██║██║╚████║██║░░██║
+ ██████╔╝██║░░██║██║░╚███║██████╔╝██████╔╝░╚███╔╝╚███╔╝██║░╚███║██████╔╝
+ ╚═════╝░╚═╝░░╚═╝╚═╝░░╚══╝╚═════╝░╚═════╝░░╚══╝░░╚══╝░╚═╝░░╚══╝╚═════╝░
+```
+
+### `> whoami`
+
+```bash
+$ sandswind --info
+
+  Name    : sandswind
+  Role    : Builder · Explorer · Thinker
+  Status  : [████████░░] always shipping...
+  Mission : turning ideas into reality, one commit at a time
+```
+
+---
+
+### `> cat interests.txt`
+
+```
+🔭  Exploring the unknown edges of technology
+🛠️  Building things that actually work
+🌊  Riding the wave of open source
+⚡  Obsessed with clean code & elegant solutions
+🎯  Making the complex feel simple
+```
+
+---
+
+### `> git log --oneline`
+
+```
+🌱  Learning    →  never stop, never settle
+🤝  Collaborating  →  great things are built together
+💡  Creating    →  from 0 to 1, that's where the magic is
+🚀  Shipping    →  ideas mean nothing without execution
+```
+
+---
+
+### `> ping sandswind`
+
+[![GitHub](https://img.shields.io/badge/GitHub-@sandswind-181717?style=flat-square&logo=github)](https://github.com/sandswind)
+
+---
+
+<sub><code>// The best way to predict the future is to build it.</code></sub>
+
+</div>
